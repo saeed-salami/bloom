@@ -1,0 +1,4 @@
+server:
+  port: 8085
+redisson:
+  redisUrl: redis://localhost:6379
